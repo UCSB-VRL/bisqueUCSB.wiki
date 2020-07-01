@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/UCSB-VRL/bisqueUCSB/master/docs/images/bisque_logo.svg)
